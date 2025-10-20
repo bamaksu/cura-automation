@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02_MakeAppointment_MissingDate.groovy</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dde747f2-8f40-4ccc-91b1-79f4c40b94c3</testCaseGuid>
+</TestCaseEntity>

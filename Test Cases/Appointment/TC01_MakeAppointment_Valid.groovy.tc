@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01_MakeAppointment_Valid.groovy</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dbbafc63-969a-44ac-956b-6557b83dec2a</testCaseGuid>
+</TestCaseEntity>
